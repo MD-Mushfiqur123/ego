@@ -1,0 +1,4 @@
+[test]
+Addr = "https://test.com"
+Debug = true
+RawDebug = false

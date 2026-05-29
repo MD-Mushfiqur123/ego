@@ -1,0 +1,10 @@
+.idea
+bin
+logs
+
+node_modules
+.vscode
+yarn.lock
+package-lock.json
+.DS_Store
+vendor
